@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sparsh Setu | Bridging Rural Communities Through Education</title>
+    <meta
+      name="description"
+      content="Sparsh Setu bridges the gap between rural communities and digital education, scholarships, nearby places, safety awareness and donation support."
+    />
+    <meta name="author" content="Sparsh Setu Team" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <!-- Open Graph tags for social sharing -->
+    <meta property="og:title" content="Sparsh Setu" />
+    <meta
+      property="og:description"
+      content="Bridging Rural Communities Through Education, Digital Awareness and Knowledge Sharing."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Sparsh Setu" />
+    <link rel="apple-touch-icon" href="images/icon-192.svg" />
+
+    <!-- Google Fonts: Poppins for headings, Open Sans for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== Loading Spinner ===== -->
+    <div id="loader" class="loader">
+      <div class="spinner"></div>
+      <p class="loader-text">Loading Sparsh Setu...</p>
+    </div>
+
+    <!-- ===== Scroll Progress Bar ===== -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- ===== Navigation Bar ===== -->
+    <header class="navbar" id="navbar">
+      <nav class="nav-container">
+        <a href="#home" class="logo">
+          <span class="logo-icon">SS</span>
+          <span class="logo-text">Sparsh Setu</span>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#scholarships">Schemes</a></li>
+          <li><a href="#safety">Digital Safety</a></li>
+          <li><a href="#places">Nearby</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Language Translate Dropdown -->
+          <div class="translate-wrap">
+            <button id="translate-btn" class="translate-btn" aria-label="Translate page">
+              🌐 <span id="translate-label">EN</span>
+            </button>
+            <div id="translate-menu" class="translate-menu">
+              <button data-lang="en">English</button>
+              <button data-lang="hi">हिंदी (Hindi)</button>
+              <button data-lang="mr">मराठी (Marathi)</button>
+            </div>
+          </div>
+
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <span class="theme-icon-light">☀️</span>
+            <span class="theme-icon-dark">🌙</span>
+          </button>
+          <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Sparsh Setu</h1>
+          <p class="hero-subtitle">
+            Bridging Rural Communities Through Education, Digital Awareness and
+            Knowledge Sharing — a bridge of touch (Sparsh) connecting villages to
+            opportunities.
+          </p>
+          <div class="hero-buttons">
+            <a href="#resources" class="btn btn-primary">Explore Resources</a>
+            <a href="#donate" class="btn btn-accent">Donate Now</a>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <img src="images/IMG_2507.jpg" alt="Rural community outreach by Sparsh Setu" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="section-title reveal">About the Project</h2>
+        <p class="section-subtitle reveal">
+          Sparsh Setu — meaning "a bridge of touch" — is an initiative that connects
+          rural communities with the resources they need to learn, grow and stay safe.
+          Our team visits nearby villages, meets children and families, and works to
+          bridge the gap where access to learning materials, digital safety knowledge
+          and government scheme information is limited. This website brings free study
+          resources, scholarship details, nearby place finders, digital safety tips and
+          a donation platform together in one place. Our mission is that no village
+          child is left behind because of lack of information or access.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon blue">📚</div>
+            <h3>Educational Resources</h3>
+            <p>
+              Free, easy-to-understand notes and lessons on English, Maths, Science and
+              computers. Designed in simple language so rural school children can study
+              on their own, even without a teacher nearby.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon green">🌐</div>
+            <h3>Digital Awareness</h3>
+            <p>
+              Practical tips on internet safety, strong passwords, online scams, fake
+              news and safe social media. Helps first-time internet users avoid fraud
+              and use smartphones and computers with confidence.
+            </p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon orange">🤝</div>
+            <h3>Community Support</h3>
+            <p>
+              Information on health, hygiene, scholarships, government schemes and
+              nearby essential places like hospitals and police stations — plus a
+              donation platform so anyone can contribute to rural welfare.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Statistics Section ===== -->
+    <section class="section stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <span class="stat-number" data-target="100">0</span><span class="stat-plus">+</span>
+            <p class="stat-label">Students Helped</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+            <p class="stat-label">Village Visits</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number" data-target="250">0</span><span class="stat-plus">+</span>
+            <p class="stat-label">Books Distributed</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-number" data-target="20">0</span><span class="stat-plus">+</span>
+            <p class="stat-label">Awareness Sessions</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Resources Section ===== -->
+    <section id="resources" class="section resources-section">
+      <div class="container">
+        <h2 class="section-title reveal">Resources</h2>
+        <p class="section-subtitle reveal">
+          Simple and useful learning resources made for rural students and first-time
+          internet users. Each topic is explained in easy language with examples.
+        </p>
+
+        <div class="resources-grid">
+          <div class="resource-card reveal">
+            <div class="resource-icon">💻</div>
+            <h3>Basic Computer Skills</h3>
+            <p>
+              Learn the parts of a computer, how to use a mouse and keyboard, type in
+              English and Marathi, open and save files, and use common software like a
+              web browser and word processor. Perfect for someone touching a computer
+              for the first time.
+            </p>
+            <a href="#safety" class="read-more">Read More →</a>
+          </div>
+          <div class="resource-card reveal">
+            <div class="resource-icon">🛡️</div>
+            <h3>Internet Safety</h3>
+            <p>
+              Understand how to browse safely: avoid harmful websites, recognise fake
+              links, protect your personal information, and what to do if something
+              looks suspicious. Includes tips for parents whose children use phones.
+            </p>
+            <a href="#safety" class="read-more">Read More →</a>
+          </div>
+          <div class="resource-card reveal">
+            <div class="resource-icon">🧼</div>
+            <h3>Health &amp; Hygiene</h3>
+            <p>
+              Simple daily habits for staying healthy — handwashing, clean drinking
+              water, sanitation, basic first aid and nutrition. Also covers seasonal
+              diseases and how to keep the village environment clean.
+            </p>
+            <a href="#places" class="read-more">Read More →</a>
+          </div>
+          <div class="resource-card reveal">
+            <div class="resource-icon">💰</div>
+            <h3>Financial Awareness</h3>
+            <p>
+              Understand savings, bank accounts, UPI and mobile payments, and how to
+              avoid money fraud. Learn the difference between needs and wants, and how
+              to budget for a family in a rural household.
+            </p>
+            <a href="#safety" class="read-more">Read More →</a>
+          </div>
+          <div class="resource-card reveal">
+            <div class="resource-icon">🏛️</div>
+            <h3>Government Schemes</h3>
+            <p>
+              Easy explanations of useful central and state government schemes for
+              rural families — housing, health, farming, education and pensions.
+              Includes who is eligible and how to apply.
+            </p>
+            <a href="#scholarships" class="read-more">Read More →</a>
+          </div>
+          <div class="resource-card reveal">
+            <div class="resource-icon">🎯</div>
+            <h3>Career Guidance</h3>
+            <p>
+              Information about different careers, vocational courses, ITI and diploma
+              options, and skill development programs. Helps students understand what
+              to study after school and where jobs are available.
+            </p>
+            <a href="#register" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Scholarship & Government Schemes Section ===== -->
+    <section id="scholarships" class="section scholarship-section">
+      <div class="container">
+        <h2 class="section-title reveal">Scholarship &amp; Government Schemes</h2>
+        <p class="section-subtitle reveal">
+          Useful scholarships and government schemes that rural students and families
+          can apply for. Each card links to the official portal where you can check
+          eligibility and apply online or at a nearby centre.
+        </p>
+
+        <div class="scholarship-grid">
+          <div class="scholarship-card reveal">
+            <div class="scholarship-badge">Scholarship</div>
+            <h3>Post-Matric Scholarship (SC/ST)</h3>
+            <p>
+              Financial help for students from SC/ST communities studying after Class 10.
+              Covers tuition fees, maintenance allowance and book grants. Apply through
+              the National Scholarship Portal with your caste and income certificate.
+            </p>
+            <a href="https://scholarships.gov.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Apply / Learn More</a>
+          </div>
+          <div class="scholarship-card reveal">
+            <div class="scholarship-badge">Scholarship</div>
+            <h3>Pre-Matric Scholarship</h3>
+            <p>
+              Support for students in Classes 1 to 8 from minority and weaker sections.
+              Provides a scholarship amount and allowance for books and stationery to
+              reduce dropouts at the primary level.
+            </p>
+            <a href="https://scholarships.gov.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Apply / Learn More</a>
+          </div>
+          <div class="scholarship-card reveal">
+            <div class="scholarship-badge">Scheme</div>
+            <h3>PM Awas Yojana (Housing)</h3>
+            <p>
+              Housing assistance for rural families without a pucca house. Eligible
+              families receive financial help to build or upgrade a home. Apply at your
+              Gram Panchayat with Aadhaar and land documents.
+            </p>
+            <a href="https://pmaymis.nic.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Apply / Learn More</a>
+          </div>
+          <div class="scholarship-card reveal">
+            <div class="scholarship-badge">Scheme</div>
+            <h3>Ayushman Bharat (Health)</h3>
+            <p>
+              Free health insurance up to ₹5 lakh per family per year for listed
+              vulnerable families. Covers hospital treatment at empanelled hospitals.
+              Check your name on the PMJAY portal with your mobile number.
+            </p>
+            <a href="https://pmjay.gov.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Apply / Learn More</a>
+          </div>
+          <div class="scholarship-card reveal">
+            <div class="scholarship-badge">Scheme</div>
+            <h3>PM Kisan Samman</h3>
+            <p>
+              ₹6,000 per year income support to small and marginal farmers, paid in
+              three instalments directly to the bank account. Register on the PM Kisan
+              portal with your Aadhaar and land records.
+            </p>
+            <a href="https://pmkisan.gov.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Apply / Learn More</a>
+          </div>
+          <div class="scholarship-card reveal">
+            <div class="scholarship-badge">Scholarship</div>
+            <h3>National Scholarship Portal</h3>
+            <p>
+              One portal to find and apply for many central and state scholarships for
+              SC, ST, OBC, minority and economically weaker students. Register once and
+              apply to multiple schemes with the same profile.
+            </p>
+            <a href="https://scholarships.gov.in" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Apply / Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Digital Safety Section ===== -->
+    <section id="safety" class="section safety-section">
+      <div class="container">
+        <h2 class="section-title reveal">Digital Safety</h2>
+        <p class="section-subtitle reveal">
+          Simple, practical tips to stay safe while using the internet and mobile
+          phones. Share these with your family and friends in the village.
+        </p>
+
+        <div class="safety-grid">
+          <div class="safety-card safety-blue reveal">
+            <div class="safety-icon">🔑</div>
+            <h3>Strong Passwords</h3>
+            <p>
+              Use long passwords with a mix of letters, numbers and symbols. Never use
+              your name or birthdate. Use a different password for each account, and
+              never share them with anyone — not even friends.
+            </p>
+          </div>
+          <div class="safety-card safety-orange reveal">
+            <div class="safety-icon">⚠️</div>
+            <h3>Online Scams</h3>
+            <p>
+              Do not trust messages or calls asking for money, OTPs, bank details or
+              KYC updates. Banks never ask for your PIN or OTP. If in doubt, visit the
+              bank branch in person or call the official helpline.
+            </p>
+          </div>
+          <div class="safety-card safety-green reveal">
+            <div class="safety-icon">💬</div>
+            <h3>Cyberbullying</h3>
+            <p>
+              If someone sends hurtful messages, threatens you or shares your photos
+              without permission, tell a parent or teacher immediately. Save the
+              messages as proof and report the account to the platform.
+            </p>
+          </div>
+          <div class="safety-card safety-red reveal">
+            <div class="safety-icon">📰</div>
+            <h3>Fake News</h3>
+            <p>
+              Before sharing any news on WhatsApp or Facebook, check if it comes from a
+              trusted source. Fake news spreads fear and confusion. When unsure, ask a
+              teacher or verify on official government websites.
+            </p>
+          </div>
+          <div class="safety-card safety-purple reveal">
+            <div class="safety-icon">📱</div>
+            <h3>Safe Social Media</h3>
+            <p>
+              Keep your account private so only people you know can see your posts. Do
+              not share personal photos, your address or school name with strangers.
+              Think before you post — anything online can be saved by others.
+            </p>
+          </div>
+          <div class="safety-card safety-teal reveal">
+            <div class="safety-icon">🔒</div>
+            <h3>Account Privacy</h3>
+            <p>
+              Turn on two-step verification (2FA) for your email and social accounts.
+              Always log out from shared or public devices, and never save passwords on
+              a phone shop or cyber café computer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Nearest Important Places Section ===== -->
+    <section id="places" class="section places-section">
+      <div class="container">
+        <h2 class="section-title reveal">Nearest Important Places</h2>
+        <p class="section-subtitle reveal">
+          Quick links to find the closest hospitals, pharmacies, police stations,
+          libraries, schools and banks around your village. Click "Find Now" to open
+          Google Maps with your location.
+        </p>
+
+        <div class="places-grid">
+          <div class="place-card reveal">
+            <div class="place-icon place-red">🏥</div>
+            <h3>Hospital</h3>
+            <p>
+              Find the nearest hospital, primary health centre (PHC) or rural
+              dispensary. Useful for emergencies, check-ups and maternal care.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm place-find-btn" data-query="hospital near me">Find Now</a>
+          </div>
+          <div class="place-card reveal">
+            <div class="place-icon place-green">💊</div>
+            <h3>Pharmacy</h3>
+            <p>
+              Locate the closest medical store or pharmacy to buy medicines, first-aid
+              supplies or health essentials when someone is unwell.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm place-find-btn" data-query="pharmacy near me">Find Now</a>
+          </div>
+          <div class="place-card reveal">
+            <div class="place-icon place-blue">📚</div>
+            <h3>Library</h3>
+            <p>
+              Find a nearby public library, reading room or study centre where students
+              can read books and prepare for exams in a quiet space.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm place-find-btn" data-query="library near me">Find Now</a>
+          </div>
+          <div class="place-card reveal">
+            <div class="place-icon place-dark">🚓</div>
+            <h3>Police Station</h3>
+            <p>
+              Locate the nearest police station for help, complaints or safety
+              emergencies. Dial 100 for urgent police assistance anytime.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm place-find-btn" data-query="police station near me">Find Now</a>
+          </div>
+          <div class="place-card reveal">
+            <div class="place-icon place-orange">🏫</div>
+            <h3>School</h3>
+            <p>
+              Find nearby schools, ZP schools and educational institutes for admission
+              enquiries, parent meetings and midday meal information.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm place-find-btn" data-query="school near me">Find Now</a>
+          </div>
+          <div class="place-card reveal">
+            <div class="place-icon place-purple">🏦</div>
+            <h3>Bank / ATM</h3>
+            <p>
+              Locate the closest bank branch or ATM for cash withdrawals, deposits,
+              passbook updates and opening new accounts or applying for loans.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm place-find-btn" data-query="bank ATM near me">Find Now</a>
+          </div>
+        </div>
+        <p class="places-note reveal">
+          Tip: "Find Now" opens Google Maps with your search. Allow location access on
+          your phone for the most accurate results.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Image Gallery Section ===== -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <h2 class="section-title reveal">Image Gallery</h2>
+        <p class="section-subtitle reveal">
+          Moments from our village visits, teaching sessions, awareness drives and
+          community activities. Hover over any image to zoom in.
+        </p>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal">
+            <img src="images/IMG_2507.jpg" alt="Community outreach with villagers" />
+            <div class="gallery-caption">Community Outreach</div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="images/4c711cd9-f77e-49dc-9bab-0889ebb72b06.jpg" alt="Village engagement session" />
+            <div class="gallery-caption">Village Engagement</div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="images/a7fd4b23-2656-4221-b2bc-52deca0f5422.jpg" alt="Teaching and learning with children" />
+            <div class="gallery-caption">Teaching &amp; Learning</div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="images/f83b515d-d3b6-4790-bfd7-d496c2d75ce1.jpg" alt="Awareness drive in the village" />
+            <div class="gallery-caption">Awareness Drive</div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="images/gallery-5.svg" alt="Community activities" />
+            <div class="gallery-caption">Community Activities</div>
+          </div>
+          <div class="gallery-item reveal">
+            <img src="images/gallery-6.svg" alt="Tree plantation" />
+            <div class="gallery-caption">Tree Plantation</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials Section ===== -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <h2 class="section-title reveal">Testimonials</h2>
+        <p class="section-subtitle reveal">
+          What students, teachers and volunteers from the village say about Sparsh Setu.
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="testimonial-avatar">A</div>
+            <h3>Aarav Sharma</h3>
+            <span class="testimonial-role">Student, Class 8</span>
+            <p>
+              "Sparsh Setu made learning easy for me. I learned how to use a computer and
+              now I help my friends too. The digital safety tips saved my father from a
+              phone scam."
+            </p>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="testimonial-avatar">M</div>
+            <h3>Meena Patil</h3>
+            <span class="testimonial-role">School Teacher</span>
+            <p>
+              "These resources are perfect for our students. The simple language and
+              clear examples make learning fun. The scholarship section helped three of
+              my students apply for government aid."
+            </p>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="testimonial-avatar">R</div>
+            <h3>Rahul Deshmukh</h3>
+            <span class="testimonial-role">Volunteer</span>
+            <p>
+              "Being part of Sparsh Setu was a life-changing experience. We reached many
+              families, spread awareness about digital safety and helped children
+              discover a love for learning."
+            </p>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Student Registration Section ===== -->
+    <section id="register" class="section register-section">
+      <div class="container">
+        <h2 class="section-title reveal">Student Registration</h2>
+        <p class="section-subtitle reveal">
+          Register as a student to get learning resources, updates about scholarship
+          sessions, awareness events and free book distributions in your village. Your
+          details are saved securely and used only to contact you.
+        </p>
+
+        <form class="register-form reveal" id="register-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-name">Full Name</label>
+              <input type="text" id="reg-name" name="full_name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-email">Email</label>
+              <input type="email" id="reg-email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="reg-phone">Phone Number</label>
+              <input type="tel" id="reg-phone" name="phone" placeholder="10-digit mobile number" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-village">Village Name</label>
+              <input type="text" id="reg-village" name="village" placeholder="Your village name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="reg-education">Education Level</label>
+            <select id="reg-education" name="education_level" required>
+              <option value="">Select your class / level</option>
+              <option value="Primary (1-5)">Primary (Class 1-5)</option>
+              <option value="Middle (6-8)">Middle (Class 6-8)</option>
+              <option value="High School (9-10)">High School (Class 9-10)</option>
+              <option value="Junior College (11-12)">Junior College (Class 11-12)</option>
+              <option value="College / Degree">College / Degree</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="reg-interests">Interests (optional)</label>
+            <input type="text" id="reg-interests" name="interests" placeholder="e.g. Computers, English, Science" />
+          </div>
+          <button type="submit" class="btn btn-primary">Register Now</button>
+          <p id="register-message" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Donate Section ===== -->
+    <section id="donate" class="section donate-section">
+      <div class="container">
+        <h2 class="section-title reveal">Donate &amp; Support</h2>
+        <p class="section-subtitle reveal">
+          Your donation helps us provide books, stationery, digital devices and
+          awareness sessions to rural children. Even a small amount can buy a book,
+          a notebook or a hygiene kit for a child in need.
+        </p>
+
+        <div class="donate-wrapper">
+          <div class="donate-info reveal">
+            <h3>Where Your Donation Goes</h3>
+            <ul class="donate-list">
+              <li>📚 Books, notebooks and study materials for children</li>
+              <li>🖥️ Tablets and computers for digital learning centres</li>
+              <li>🧴 Health and hygiene kits for families</li>
+              <li>🎤 Awareness sessions and workshops in villages</li>
+              <li>🌱 Tree plantation and community clean-up drives</li>
+              <li>🎒 School bags, uniforms and stationery for new students</li>
+            </ul>
+            <p class="donate-thanks">
+              Thank you for supporting rural education and awareness. Sparsh Setu means
+              a bridge of touch — your contribution is that touch.
+            </p>
+          </div>
+
+          <form class="donate-form reveal" id="donate-form">
+            <h3>Make a Donation</h3>
+            <div class="form-group">
+              <label for="donor-name">Your Name</label>
+              <input type="text" id="donor-name" name="donor_name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="donor-email">Email</label>
+              <input type="email" id="donor-email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="donor-phone">Phone (optional)</label>
+              <input type="tel" id="donor-phone" name="phone" placeholder="10-digit mobile number" />
+            </div>
+            <div class="form-group">
+              <label for="donor-amount">Amount (₹)</label>
+              <div class="amount-chips">
+                <button type="button" class="chip" data-amount="100">₹100</button>
+                <button type="button" class="chip" data-amount="250">₹250</button>
+                <button type="button" class="chip" data-amount="500">₹500</button>
+                <button type="button" class="chip" data-amount="1000">₹1000</button>
+              </div>
+              <input type="number" id="donor-amount" name="amount" placeholder="Enter amount" min="1" required />
+            </div>
+            <div class="form-group">
+              <label for="donor-message">Message (optional)</label>
+              <textarea id="donor-message" name="message" rows="3" placeholder="A message for the students..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent">Donate Now</button>
+            <p id="donate-message" class="form-message"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="section-title reveal">Contact Us</h2>
+        <p class="section-subtitle reveal">
+          Have a question, want to volunteer, or need help with a scheme application?
+          Send us a message and our team will get back to you.
+        </p>
+
+        <div class="contact-wrapper">
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <p id="form-message" class="form-message"></p>
+          </form>
+
+          <div class="contact-info reveal">
+            <h3>Get in Touch</h3>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <div><strong>Email</strong><br />sparshsetu@example.com</div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div><strong>Phone</strong><br />+91 98765 43210</div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div><strong>Location</strong><br />Sparsh Setu Office, District, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h3 class="logo-text">Sparsh Setu</h3>
+          <p>Bridging rural communities through education, digital awareness and knowledge sharing. A bridge of touch connecting villages to opportunities.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#resources">Learning Resources</a></li>
+            <li><a href="#scholarships">Scholarships &amp; Schemes</a></li>
+            <li><a href="#safety">Digital Safety</a></li>
+            <li><a href="#places">Nearby Places</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+            <a href="#" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Sparsh Setu | Bridging rural communities with care and compassion.</p>
+      </div>
+    </footer>
+
+    <!-- ===== Back to Top Button ===== -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
